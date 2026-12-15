@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ebbrbq"
+version = "0.1.0"
+description = "Query-aware extensions to RaBitQ vector quantization"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "numba"]
+
+[project.optional-dependencies]
+dev = ["pytest", "scikit-learn", "h5py"]
+
+[tool.setuptools]
+packages = ["ebbrbq"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
